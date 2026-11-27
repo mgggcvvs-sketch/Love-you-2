@@ -1,0 +1,6 @@
+{
+  "name": "LovGPT2",
+  "description": "Personal Super AI for Hindi & English chat, script writing, 4K image generation, and video scene studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

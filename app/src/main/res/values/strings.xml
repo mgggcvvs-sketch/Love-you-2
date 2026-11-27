@@ -1,0 +1,109 @@
+<resources>
+    <string name="app_name">LovGPT2</string>
+    <string name="brand_title">LovGPT2</string>
+    <string name="brand_subtitle">AI चैट और स्क्रिप्ट स्टूडियो</string>
+    <string name="status_live">Gemini Live</string>
+    <string name="status_offline">ऑफ़लाइन</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_chat">AI चैट</string>
+    <string name="tab_image">4K इमेज</string>
+    <string name="tab_video">वीडियो स्टूडियो</string>
+    <string name="tab_settings">सेटिंग्स</string>
+
+    <!-- Chat Screen -->
+    <string name="chat_hero_headline">आपकी हर कल्पना अब AI के साथ!</string>
+    <string name="chat_welcome_title">नमस्ते! मैं LovGPT2 हूँ!</string>
+    <string name="chat_welcome_message">नमस्ते! मैं LovGPT2 हूँ। मुझसे दुनिया का कोई भी सवाल पूछें, किसी भी तरह की कॉमेडी या एक्शन स्क्रिप्ट लिखवाएं, या कोई भी काम करवाएं।</string>
+    <string name="chat_input_hint">यहाँ अपना सवाल या स्क्रिप्ट का आइडिया लिखें…</string>
+    <string name="chat_send">भेजें</string>
+    <string name="chat_thinking">LovGPT2 लिख रहा है…</string>
+    <string name="chat_copy">कॉपी करें</string>
+    <string name="chat_copied_toast">टेक्स्ट कॉपी हो गया!</string>
+    <string name="chat_share">शेयर</string>
+    <string name="chat_clear">नई चैट</string>
+    <string name="chat_mic_desc">वॉइस इनपुट (Gemini Live)</string>
+
+    <!-- Image Studio Screen -->
+    <string name="image_input_hint">कैसी फोटो बनानी है? (जैसे: Flying futuristic car in Mumbai)</string>
+    <string name="image_generate_cta">4K फोटो बनाएं</string>
+    <string name="image_empty_hint">ऊपर प्रॉम्प्ट लिखें या नीचे से कोई सैंपल चुनें — आपकी हाई-रेज़ोल्यूशन AI इमेज यहाँ तैयार होगी।</string>
+    <string name="image_loading_title">आपकी AI इमेज तैयार हो रही है…</string>
+    <string name="image_loading_subtitle">हाई-क्वालिटी इमेज बनने में 20–60 सेकंड लग सकते हैं</string>
+    <string name="image_save">डाउनलोड</string>
+    <string name="image_saved_toast">इमेज गैलरी में सेव हो गई!</string>
+    <string name="image_share">शेयर करें</string>
+    <string name="image_recent_title">हालिया क्रिएशन</string>
+    <string name="image_showcase_title">इंस्पिरेशन और सैंपल गैलरी (टैप करके आज़माएं)</string>
+
+    <!-- Video Studio Screen -->
+    <string name="video_input_hint">अपनी वीडियो की कहानी या सीन लिखें (जैसे: एक कॉमेडी सीन जहाँ रोबोट चाय बना रहा है)…</string>
+    <string name="video_generate_cta">वीडियो सीन और स्क्रिप्ट तैयार करें</string>
+    <string name="video_empty_hint">अपना आइडिया लिखें — AI डायरेक्टर 3 विजुअल स्टोरीबोर्ड सीन, कैमरा मूवमेंट और वॉइसओवर स्क्रिप्ट तैयार करेगा।</string>
+    <string name="video_director_loading">AI डायरेक्टर स्टोरीबोर्ड और स्क्रिप्ट लिख रहा है…</string>
+    <string name="video_frames_loading">सीन %1$d / %2$d की फोटो तैयार हो रही है…</string>
+    <string name="video_play">चलाएं</string>
+    <string name="video_pause">रोकें</string>
+    <string name="video_voice_on">वॉइस चालू</string>
+    <string name="video_voice_off">वॉइस बंद</string>
+    <string name="video_script_title">डायरेक्टर वॉइसओवर स्क्रिप्ट</string>
+    <string name="video_storyboard_cards_title">विजुअल स्टोरीबोर्ड सीन कार्ड्स</string>
+    <string name="video_copy_prompt">प्रॉम्प्ट कॉपी करें</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">सेटिंग्स और API सेटअप</string>
+    <string name="settings_api_title">Gemini API Key (APK मोड)</string>
+    <string name="settings_api_subtitle">Android APK डाउनलोड करके अपने फोन में चलाने के लिए नीचे अपनी Gemini API Key सेव करें। Key केवल आपके फोन में सुरक्षित सेव रहती है।</string>
+    <string name="settings_api_hint">AIzaSy... अपनी Gemini API Key यहाँ पेस्ट करें</string>
+    <string name="settings_api_save">सेव करें (Save)</string>
+    <string name="settings_api_test">कनेक्शन जांचें (Test)</string>
+    <string name="settings_api_testing">जांच हो रही है…</string>
+    <string name="settings_api_clear">Key हटाएं</string>
+    <string name="settings_api_active_custom">कस्टम Gemini API Key सक्रिय</string>
+    <string name="settings_api_active_firebase">Firebase AI Logic (डिफ़ॉल्ट) सक्रिय</string>
+    <string name="settings_api_guide">फ्री API Key कैसे पाएं: aistudio.google.com/apikey पर जाएं → Create API Key दबाएं → कॉपी करके ऊपर पेस्ट करें और "सेव करें" दबाएं।</string>
+
+    <!-- Gemini Live Modal -->
+    <string name="live_title">Gemini Live असिस्टेंट</string>
+    <string name="live_subtitle">माइक दबाकर हिंदी/इंग्लिश में बोलें या नीचे लिखें</string>
+    <string name="live_listening">सुन रहा हूँ… बोलें</string>
+    <string name="live_tap_to_speak">बोलने के लिए माइक दबाएं</string>
+    <string name="live_input_hint">यहाँ लिखकर भी पूछ सकते हैं…</string>
+    <string name="live_mic_permission_needed">वॉइस इनपुट के लिए माइक्रोफोन अनुमति आवश्यक है। आप नीचे टाइप करके भी बात कर सकते हैं।</string>
+    <string name="live_mic_unavailable">इस डिवाइस पर वॉइस रिकग्निशन उपलब्ध नहीं है। कृपया नीचे टाइप करके पूछें।</string>
+
+    <!-- Privacy & Info -->
+    <string name="privacy_info_button_desc">ऐप जानकारी और प्राइवेसी पॉलिसी</string>
+    <string name="privacy_dialog_title">LovGPT2 — जानकारी और प्राइवेसी</string>
+    <string name="privacy_dialog_permissions_title">अनुमतियाँ (Permissions)</string>
+    <string name="privacy_dialog_permissions_body">• INTERNET और ACCESS_NETWORK_STATE: AI चैट, 4K इमेज, वीडियो स्टोरीबोर्ड और Gemini Live के लिए।\n• RECORD_AUDIO (वैकल्पिक): केवल तब माँगी जाती है जब आप Gemini Live में माइक दबाते हैं।\n• कोई कैमरा, लोकेशन, कॉन्टैक्ट या ब्रॉड स्टोरेज परमिशन नहीं ली जाती।</string>
+    <string name="privacy_dialog_data_title">डेटा और गोपनीयता (v1.0)</string>
+    <string name="privacy_dialog_data_body">• आपकी चैट और वैकल्पिक Gemini API Key केवल आपके फोन की लोकल स्टोरेज (DataStore) में सेव रहती है।\n• AI प्रॉम्प्ट सुरक्षित HTTPS कनेक्शन के ज़रिए प्रोसेस होते हैं।\n• आप नीचे दिए बटन से कभी भी अपना पूरा लोकल डेटा एक टैप में मिटा सकते हैं।</string>
+    <string name="privacy_clear_data">सारा सेव डेटा मिटाएं</string>
+    <string name="privacy_data_cleared_toast">ऐप का सारा सेव डेटा मिटा दिया गया!</string>
+
+    <!-- Side Drawer & Chat History -->
+    <string name="drawer_menu_desc">मेनू और इतिहास खोलें</string>
+    <string name="drawer_title">मेनू और इतिहास</string>
+    <string name="drawer_new_chat">+ नई चैट शुरू करें</string>
+    <string name="drawer_history_heading">पुरानी चैट (इतिहास)</string>
+    <string name="drawer_history_empty">अभी कोई पुरानी चैट सेव नहीं है। चैट शुरू करें, यह यहाँ अपने आप सेव हो जाएगी!</string>
+    <string name="drawer_clear_history">इतिहास साफ़ करें (Clear History)</string>
+    <string name="drawer_history_cleared_toast">सभी पुरानी चैट हटा दी गईं!</string>
+
+    <!-- Play Store AI Content Reporting & Disclaimer -->
+    <string name="ai_content_disclaimer">AI द्वारा निर्मित सामग्री में त्रुटियाँ हो सकती हैं।</string>
+    <string name="report_ai_action">रिपोर्ट</string>
+    <string name="report_ai_title">AI सामग्री की रिपोर्ट करें</string>
+    <string name="report_ai_subtitle">कृपया बताएं कि इस %1$s में क्या समस्या है:</string>
+    <string name="report_reason_inaccurate">गलत या भ्रामक जानकारी</string>
+    <string name="report_reason_harmful">अनुचित या हानिकारक सामग्री</string>
+    <string name="report_reason_policy">कॉपीराइट या नीति उल्लंघन</string>
+    <string name="report_reason_other">अन्य समस्या</string>
+    <string name="report_ai_submit">रिपोर्ट भेजें</string>
+    <string name="report_ai_submitted_toast">आपकी रिपोर्ट दर्ज कर ली गई है। धन्यवाद!</string>
+
+    <!-- Common -->
+    <string name="retry">पुनः प्रयास करें</string>
+    <string name="close">बंद करें</string>
+</resources>

@@ -1,0 +1,200 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Soft ambient cyan/violet halo behind robot -->
+    <path android:pathData="M100,100m-88,0a88,88 0,1 1,176 0a88,88 0,1 1,-176 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="98"
+                android:gradientRadius="88"
+                android:startColor="#5538BDF8"
+                android:centerColor="#2A7C3AED"
+                android:endColor="#0012093B" />
+        </aapt:attr>
+    </path>
+
+    <!-- Golden Crown on top of head -->
+    <path
+        android:pathData="M74,36 L81,18 L92,28 L100,13 L108,28 L119,18 L126,36 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="74"
+                android:startY="14"
+                android:endX="126"
+                android:endY="36"
+                android:startColor="#FDE047"
+                android:centerColor="#F59E0B"
+                android:endColor="#D97706" />
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M81,16m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M100,11m-3.5,0a3.5,3.5 0,1 1,7 0a3.5,3.5 0,1 1,-7 0" />
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M119,16m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+
+    <!-- Headphone Arch -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#60A5FA"
+        android:strokeWidth="6"
+        android:pathData="M45,86 C45,42 155,42 155,86" />
+
+    <!-- Left & Right Ear Headphones -->
+    <path
+        android:pathData="M34,72 C34,66 39,62 45,62 L52,62 L52,108 L45,108 C39,108 34,104 34,98 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="34"
+                android:startY="62"
+                android:endX="52"
+                android:endY="108"
+                android:startColor="#93C5FD"
+                android:endColor="#2563EB" />
+        </aapt:attr>
+    </path>
+    <path
+        android:pathData="M148,62 L155,62 C161,62 166,66 166,72 L166,98 C166,104 161,108 155,108 L148,108 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="148"
+                android:startY="62"
+                android:endX="166"
+                android:endY="108"
+                android:startColor="#93C5FD"
+                android:endColor="#2563EB" />
+        </aapt:attr>
+    </path>
+
+    <!-- Robot Glossy White Rounded Head -->
+    <path
+        android:pathData="M50,62 C50,43 68,36 100,36 C132,36 150,43 150,62 L150,104 C150,122 132,130 100,130 C68,130 50,122 50,104 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="60"
+                android:startY="36"
+                android:endX="140"
+                android:endY="130"
+                android:startColor="#FFFFFF"
+                android:centerColor="#EEF2FF"
+                android:endColor="#C7D2FE" />
+        </aapt:attr>
+    </path>
+
+    <!-- Gloss highlight on top of head -->
+    <path
+        android:fillColor="#88FFFFFF"
+        android:pathData="M68,44 C82,39 118,39 132,44 C122,49 78,49 68,44 Z" />
+
+    <!-- Dark Sapphire Visor Screen -->
+    <path
+        android:pathData="M62,67 C62,56 72,52 100,52 C128,52 138,56 138,67 L138,98 C138,110 128,115 100,115 C72,115 62,110 62,98 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="62"
+                android:startY="52"
+                android:endX="138"
+                android:endY="115"
+                android:startColor="#1E1B4B"
+                android:endColor="#090D26" />
+        </aapt:attr>
+    </path>
+
+    <!-- Happy Glowing Cyan Eyes -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:pathData="M74,82 C78,72 88,72 92,82" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:pathData="M108,82 C112,72 122,72 126,82" />
+
+    <!-- Happy Glowing Cyan Smile -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#67E8F9"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M88,96 C94,104 106,104 112,96" />
+
+    <!-- Rosy holographic cheeks -->
+    <path
+        android:fillColor="#66C084FC"
+        android:pathData="M73,93m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+    <path
+        android:fillColor="#66C084FC"
+        android:pathData="M127,93m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Neck Connector -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M88,129 L112,129 L110,140 L90,140 Z" />
+
+    <!-- Robot Torso / Shoulders -->
+    <path
+        android:pathData="M58,154 C58,140 74,136 100,136 C126,136 142,140 142,154 L146,188 L54,188 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="58"
+                android:startY="136"
+                android:endX="142"
+                android:endY="188"
+                android:startColor="#FFFFFF"
+                android:endColor="#C7D2FE" />
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Holographic Chest Core Badge -->
+    <path
+        android:pathData="M80,152 L120,152 C124,152 127,155 127,159 L127,178 C127,182 124,185 120,185 L80,185 C76,185 73,182 73,178 L73,159 C73,155 76,152 80,152 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="73"
+                android:startY="152"
+                android:endX="127"
+                android:endY="185"
+                android:startColor="#38BDF8"
+                android:endColor="#7C3AED" />
+        </aapt:attr>
+    </path>
+    <!-- Crisp glowing core ring -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,168.5m-7,0a7,7 0,1 1,14 0a7,7 0,1 1,-14 0" />
+    <path
+        android:fillColor="#22D3EE"
+        android:pathData="M100,168.5m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+
+    <!-- Sparkle stars around mascot -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M34,42 L36.5,47.5 L42,50 L36.5,52.5 L34,58 L31.5,52.5 L26,50 L31.5,47.5 Z" />
+    <path
+        android:fillColor="#FDE047"
+        android:pathData="M168,36 L170,41 L175,43 L170,45 L168,50 L166,45 L161,43 L166,41 Z" />
+    <path
+        android:fillColor="#E879F9"
+        android:pathData="M174,128 L175.8,131.8 L179.5,133.5 L175.8,135.2 L174,139 L172.2,135.2 L168.5,133.5 L172.2,131.8 Z" />
+</vector>

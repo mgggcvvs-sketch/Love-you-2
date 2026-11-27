@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- Deep Nebula Backdrop -->
+    <path android:pathData="M0,0h320v240h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="320" android:endY="240"
+                android:startColor="#0B0F2E" android:centerColor="#3B0764" android:endColor="#0F172A" />
+        </aapt:attr>
+    </path>
+    <!-- Golden Cosmic Mane Halo -->
+    <path android:pathData="M160,120m-78,0a78,78 0,1 1,156 0a78,78 0,1 1,-156 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="160" android:centerY="120" android:gradientRadius="78"
+                android:startColor="#FDE047" android:centerColor="#F59E0B" android:endColor="#00EA580C" />
+        </aapt:attr>
+    </path>
+    <!-- Stylized Lion Mane Crest -->
+    <path android:fillColor="#EA580C"
+        android:pathData="M160,36 L184,54 L214,50 L218,78 L242,96 L228,124 L236,154 L208,166 L194,194 L160,184 L126,194 L112,166 L84,154 L92,124 L78,96 L102,78 L106,50 L136,54 Z" />
+    <!-- Lion Face -->
+    <path android:pathData="M160,64 C190,64 206,86 206,118 C206,150 186,172 160,172 C134,172 114,150 114,118 C114,86 130,64 160,64 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="160" android:startY="64" android:endX="160" android:endY="172"
+                android:startColor="#FEF08A" android:endColor="#F59E0B" />
+        </aapt:attr>
+    </path>
+    <!-- Glowing Cyan Eyes -->
+    <path android:fillColor="#22D3EE" android:pathData="M138,106 L150,110 L138,116 Z M182,106 L170,110 L182,116 Z" />
+    <!-- Nose & Muzzle -->
+    <path android:fillColor="#7C2D12" android:pathData="M150,126 L170,126 L160,138 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#7C2D12" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M146,148 Q160,158 174,148" />
+    <!-- Starfield -->
+    <path android:fillColor="#FFFFFF" android:pathData="M34,38m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0 M284,48m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0 M52,192m-2,0a2,2 0,1 1,4 0a2,2 0,1 1,-4 0 M274,198m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

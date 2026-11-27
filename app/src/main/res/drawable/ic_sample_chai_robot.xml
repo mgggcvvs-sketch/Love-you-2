@@ -1,0 +1,34 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- Warm Golden Street Evening Backdrop -->
+    <path android:pathData="M0,0h320v240h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="320" android:endY="240"
+                android:startColor="#431407" android:centerColor="#9A3412" android:endColor="#F59E0B" />
+        </aapt:attr>
+    </path>
+    <!-- Bokeh Warm Lights -->
+    <path android:fillColor="#55FDE047" android:pathData="M52,44m-18,0a18,18 0,1 1,36 0a18,18 0,1 1,-36 0" />
+    <path android:fillColor="#44FDBA74" android:pathData="M270,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0" />
+    <!-- Cute 3D Cartoon Robot Head -->
+    <path android:fillColor="#FFFFFF" android:pathData="M96,42 C96,28 112,22 142,22 C172,22 188,28 188,42 L188,88 C188,104 172,110 142,110 C112,110 96,104 96,88 Z" />
+    <path android:fillColor="#1E1B4B" android:pathData="M108,46 C108,38 118,34 142,34 C166,34 176,38 176,46 L176,78 C176,88 166,92 142,92 C118,92 108,88 108,78 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#38BDF8" android:strokeWidth="5" android:strokeLineCap="round"
+        android:pathData="M120,64 C124,56 132,56 136,64 M148,64 C152,56 160,56 164,64" />
+    <path android:fillColor="#00000000" android:strokeColor="#FDE047" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M132,76 C138,82 146,82 152,76" />
+    <!-- Robot Body & Apron -->
+    <path android:fillColor="#E0E7FF" android:pathData="M102,116 L182,116 L190,192 L94,192 Z" />
+    <path android:fillColor="#7C3AED" android:pathData="M116,132 L168,132 L172,192 L112,192 Z" />
+    <!-- Steaming Kulhad Chai Cup -->
+    <path android:fillColor="#D97706" android:pathData="M214,132 L258,132 L250,186 L222,186 Z" />
+    <path android:fillColor="#FEF3C7" android:pathData="M214,132 L258,132 L258,140 L214,140 Z" />
+    <path android:fillColor="#00000000" android:strokeColor="#FEF08A" android:strokeWidth="3.5" android:strokeLineCap="round"
+        android:pathData="M226,120 Q220,108 228,96 M240,120 Q234,106 242,92 M250,122 Q246,112 252,100" />
+    <!-- Wooden Chai Stall Counter -->
+    <path android:fillColor="#451A03" android:pathData="M0,186h320v54h-320z" />
+</vector>

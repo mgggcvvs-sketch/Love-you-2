@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="generated_media"
+        path="generated_media/" />
+    <external-files-path
+        name="saved_pictures"
+        path="Pictures/LovGPT2/" />
+    <files-path
+        name="internal_pictures"
+        path="LovGPT2/" />
+</paths>

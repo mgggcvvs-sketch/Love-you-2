@@ -1,0 +1,43 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="320dp"
+    android:height="240dp"
+    android:viewportWidth="320"
+    android:viewportHeight="240">
+    <!-- Twilight Cyberpunk Sky -->
+    <path android:pathData="M0,0h320v240h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="0" android:endX="320" android:endY="240"
+                android:startColor="#0F172A" android:centerColor="#311068" android:endColor="#7E22CE" />
+        </aapt:attr>
+    </path>
+    <!-- Glowing Moon / Sun Halo -->
+    <path android:pathData="M235,62m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="235" android:centerY="62" android:gradientRadius="42"
+                android:startColor="#FDE047" android:centerColor="#FB7185" android:endColor="#00FB7185" />
+        </aapt:attr>
+    </path>
+    <!-- Futuristic Skyline Towers -->
+    <path android:fillColor="#1E1B4B" android:pathData="M12,240 L12,95 L48,95 L48,240 Z" />
+    <path android:fillColor="#1E1B4B" android:pathData="M56,240 L56,64 L96,64 L96,240 Z" />
+    <path android:fillColor="#172554" android:pathData="M110,240 L110,110 L210,110 L210,240 Z" />
+    <path android:fillColor="#1E1B4B" android:pathData="M222,240 L222,78 L266,78 L266,240 Z" />
+    <path android:fillColor="#1E1B4B" android:pathData="M274,240 L274,104 L312,104 L312,240 Z" />
+    <!-- Gateway Arch Silhouette -->
+    <path android:fillColor="#0F172A" android:pathData="M134,240 L134,158 C134,138 186,138 186,158 L186,240 L172,240 L172,166 C172,155 148,155 148,166 L148,240 Z" />
+    <!-- Neon Window Strips -->
+    <path android:fillColor="#22D3EE" android:pathData="M64,76h22v4h-22z M64,88h22v4h-22z M64,100h22v4h-22z M232,92h24v4h-24z M232,106h24v4h-24z" />
+    <!-- Flying Neon Car & Light Trail -->
+    <path android:fillColor="#00000000" android:strokeColor="#38BDF8" android:strokeWidth="4" android:strokeLineCap="round"
+        android:pathData="M18,144 Q115,122 248,140" />
+    <path android:fillColor="#F472B6" android:pathData="M168,125 C176,118 198,118 208,126 L216,135 L158,135 Z" />
+    <path android:fillColor="#38BDF8" android:pathData="M174,126 L198,126 L204,132 L168,132 Z" />
+    <!-- Ocean Neon Reflection -->
+    <path android:pathData="M0,196h320v44h-320z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="196" android:endX="0" android:endY="240"
+                android:startColor="#8806B6D4" android:endColor="#EE0F172A" />
+        </aapt:attr>
+    </path>
+</vector>

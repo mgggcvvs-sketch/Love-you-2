@@ -1,0 +1,106 @@
+name: App Review, Build APK & AAB (LovGPT2)
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  review-and-build:
+    name: App Review & Build APK + AAB
+    runs-on: ubuntu-latest
+
+    steps:
+      # 1. कोड डाउनलोड करना
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      # 2. Java 17 और Gradle 9.3.1 (Native Android) सेटअप करना
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Set up Gradle 9.3.1
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
+
+      # 3. Debug Keystore तैयार करना
+      - name: Restore or generate debug keystore
+        run: |
+          if [ ! -f debug.keystore ]; then
+            if [ -f debug.keystore.base64 ]; then
+              base64 -d debug.keystore.base64 > debug.keystore
+            else
+              keytool -genkey -v -keystore debug.keystore \
+                -storepass android -alias androiddebugkey -keypass android \
+                -keyalg RSA -keysize 2048 -validity 10000 \
+                -dname "CN=Android Debug,O=Android,C=US"
+            fi
+          fi
+
+      # 4. ऐप की कमियां और कोड एरर जांचना (App Review & Unit Tests)
+      - name: Check Code Errors & Run Unit Tests
+        run: gradle :app:testDebugUnitTest --tests "com.example.ExampleUnitTest" --no-daemon
+
+      # 5. फ़ोन में सीधे इंस्टॉल करने के लिए APK और AAB बनाना
+      - name: Build Direct Install APK & AAB
+        run: gradle :app:assembleDebug :app:bundleDebug --no-daemon
+
+      - name: Collect Build Outputs
+        run: |
+          mkdir -p release-artifacts
+          cp app/build/outputs/apk/debug/app-debug.apk release-artifacts/LovGPT2-direct-install.apk
+          cp app/build/outputs/apk/debug/app-debug.apk release-artifacts/LovGPT2.apk
+          cp app/build/outputs/bundle/debug/app-debug.aab release-artifacts/LovGPT2-debug.aab
+
+      # 6. Play Store के लिए Signed Release APK व AAB (यदि GitHub Secrets सेट हों)
+      - name: Check Play Store release signing secrets
+        id: release_signing
+        env:
+          HAS_SECRETS: ${{ secrets.UPLOAD_KEYSTORE_BASE64 != '' && secrets.STORE_PASSWORD != '' && secrets.KEY_PASSWORD != '' }}
+        run: echo "enabled=$HAS_SECRETS" >> "$GITHUB_OUTPUT"
+
+      - name: Build Signed Play Store APK & AAB
+        if: steps.release_signing.outputs.enabled == 'true'
+        env:
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEYSTORE_PATH: ${{ github.workspace }}/my-upload-key.jks
+        run: |
+          echo "$UPLOAD_KEYSTORE_BASE64" | base64 -d > "$KEYSTORE_PATH"
+          gradle :app:assembleRelease :app:bundleRelease --no-daemon
+          cp app/build/outputs/apk/release/app-release.apk release-artifacts/LovGPT2-release.apk
+          cp app/build/outputs/apk/release/app-release.apk release-artifacts/LovGPT2.apk
+          cp app/build/outputs/bundle/release/app-release.aab release-artifacts/LovGPT2-playstore.aab
+          rm -f "$KEYSTORE_PATH"
+
+      # 7. डायरेक्ट डाउनलोड करने के लिए APK और AAB अपलोड करना (Actions Artifact)
+      - name: Upload Direct APK & AAB Download Bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: LovGPT2-Final-APK-and-AAB
+          path: release-artifacts/
+          if-no-files-found: error
+
+      # 8. पब्लिक डायरेक्ट डाउनलोड लिंक के लिए GitHub Release पर LovGPT2.apk पब्लिश करना
+      - name: Publish Direct Download APK to GitHub Releases
+        if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: LovGPT2 Latest Android Build
+          make_latest: true
+          files: |
+            release-artifacts/LovGPT2.apk
+            release-artifacts/LovGPT2-debug.aab
+            release-artifacts/LovGPT2-playstore.aab
+          fail_on_unmatched_files: false

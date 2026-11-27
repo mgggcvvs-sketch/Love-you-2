@@ -1,0 +1,57 @@
+name: Generate Release Signing Keystore (Manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      store_password:
+        description: 'Keystore Password (min 6 characters - remember this!)'
+        required: true
+        type: string
+      key_password:
+        description: 'Key Password (min 6 characters - remember this!)'
+        required: true
+        type: string
+      owner_name:
+        description: 'Developer or App Name (e.g. LovGPT2)'
+        required: true
+        default: 'LovGPT2'
+        type: string
+
+jobs:
+  create-keystore:
+    name: Create Private Upload Keystore
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate my-upload-key.jks and fingerprints
+        env:
+          STORE_PASS: ${{ inputs.store_password }}
+          KEY_PASS: ${{ inputs.key_password }}
+          OWNER: ${{ inputs.owner_name }}
+        run: |
+          mkdir -p keystore-output
+          keytool -genkeypair -v \
+            -keystore keystore-output/my-upload-key.jks \
+            -alias upload \
+            -keyalg RSA \
+            -keysize 2048 \
+            -validity 10000 \
+            -storepass "$STORE_PASS" \
+            -keypass "$KEY_PASS" \
+            -dname "CN=${OWNER}, O=${OWNER}, C=IN"
+
+          base64 -w 0 keystore-output/my-upload-key.jks > keystore-output/UPLOAD_KEYSTORE_BASE64.txt
+
+          echo "=== SHA-1 & SHA-256 Fingerprints (Add these to Firebase Console) ===" > keystore-output/FINGERPRINTS.txt
+          keytool -list -v \
+            -keystore keystore-output/my-upload-key.jks \
+            -alias upload \
+            -storepass "$STORE_PASS" | grep -E "SHA1:|SHA256:" >> keystore-output/FINGERPRINTS.txt
+          cat keystore-output/FINGERPRINTS.txt
+
+      - name: Upload private keystore package (expires in 1 day)
+        uses: actions/upload-artifact@v4
+        with:
+          name: private-upload-keystore-DO-NOT-SHARE
+          path: keystore-output/
+          retention-days: 1
+          if-no-files-found: error
